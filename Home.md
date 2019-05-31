@@ -18,6 +18,6 @@ Se crean tres test, dos test para dispacherCall, uno que recibe 10 llamadas y ot
 
 Se crearon comentarios en cada clase, adicional se crearon los java docs respectivos.
 
-Adicional quisiera agregar que es posible hacer uso del patrón leader/follower para este ejercicio pero por cuestiones de simplicidad del mismo se selecciono manejo de colas y singleton.
+Adicional quisiera agregar que es posible hacer uso del patrón leader/follower para este ejercicio pero por simplicidad del mismo se selecciono manejo de colas básico y singleton.
 
 Gracias.
